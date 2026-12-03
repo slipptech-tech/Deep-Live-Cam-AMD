@@ -1,0 +1,5 @@
+# CPU-only build. No GPU runtime; the app uses CPUExecutionProvider.
+# Do NOT also install onnxruntime-gpu / onnxruntime-directml into the same
+# environment — they all provide the "onnxruntime" package and will collide.
+-r requirements.txt
+onnxruntime==1.23.0

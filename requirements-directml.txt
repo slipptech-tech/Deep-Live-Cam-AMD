@@ -1,0 +1,9 @@
+# AMD Radeon / Intel Arc / any DirectX 12 GPU (DmlExecutionProvider).
+# Requires Windows 10 1903+ and a DirectX 12 capable GPU.
+# Do NOT also install onnxruntime, onnxruntime-gpu or onnxruntime-openvino
+# into the same environment — they all provide the "onnxruntime" package and
+# will collide. If you are switching from CUDA, run:
+#   pip uninstall -y onnxruntime onnxruntime-gpu
+# first.
+-r requirements.txt
+onnxruntime-directml==1.24.4
