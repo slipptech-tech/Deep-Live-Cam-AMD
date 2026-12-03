@@ -1,4 +1,4 @@
-<h1 align="center">Deep-Live-Cam 2.1.6</h1>
+<h1 align="center">Deep-Live-Cam 2.1.6 AMD</h1>
 
 <p align="center">
   Real-time face swap and video deepfake with a single click and only a single image.
@@ -12,31 +12,48 @@
   <img src="media/demo.gif" alt="Demo GIF" width="800">
 </p>
 
-##  Disclaimer
 
-This deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.
+A reworked and enhanced version of Deep-Live-Cam, introducing new features, an improved processing pipeline, and advanced hardware optimization.
 
-We are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.
+Designed primarily for AMD Radeon graphics cards, this edition focuses on performance, stability, and efficient resource utilization during real-time AI video processing.
 
-- Ethical Use: Users are expected to use this software responsibly and legally. If using a real person's face, obtain their consent and clearly label any output as a deepfake when sharing online.
+<img width="1059" height="993" alt="image" src="https://github.com/user-attachments/assets/3d0946e0-9a34-4ffa-8343-59d745480654" />
 
-- Content Restrictions: The software includes built-in checks to prevent processing inappropriate media, such as nudity, graphic content, or sensitive material.
+## What's New
 
-- Legal Compliance: We adhere to all relevant laws and ethical guidelines. If legally required, we may shut down the project or add watermarks to the output.
+### AMD Radeon Optimization
+- Improved compatibility with AMD Radeon GPUs.
+- Optimized CPU and GPU workload distribution.
+- More efficient GPU resource utilization.
+- Improved processing stability.
+- Hardware-specific performance configurations.
 
-- User Responsibility: We are not responsible for end-user actions. Users must ensure their use of the software aligns with ethical standards and legal requirements.
+### OBS Studio Integration
+- OBS Studio compatibility.
+- Virtual camera support.
+- Real-time video output.
+- Improved integration with streaming and recording workflows.
 
-By using this software, you agree to these terms and commit to using it in a manner that respects the rights and dignity of others.
+### Advanced Performance Controls
+- Customizable FPS limits.
+- Adjustable processing settings.
+- CPU/GPU workload distribution.
+- Performance optimization profiles.
+- Flexible resource management.
+- Improved frame processing stability.
 
-Users are expected to use this software responsibly and legally. If using a real person's face, obtain their consent and clearly label any output as a deepfake when sharing online. We are not responsible for end-user actions.
+### Virtual Camera
+- Real-time virtual camera output.
+- Support for compatible applications.
+- Configurable video output.
+- Integration with streaming software.
 
-## Pre-built Deep-Live-Cam 2.8 Ultimate!
-
-<p align="center">
-  <a href="https://deeplivecam.net/index.php/quickstart">
-    <img src="https://github.com/user-attachments/assets/fa2cdf79-c933-4b93-844a-b087192261ed" width="100%" alt="Lite / Ultimate Download Banner">
-  </a>
-</p>
+### Improved Processing Engine
+- Reworked frame processing pipeline.
+- Improved frame synchronization.
+- Enhanced resource management.
+- Reduced unnecessary processing overhead.
+- Improved stability during extended sessions.
 
 <p align="center">
 <a href="https://deeplivecam.net/index.php/plans/nvidia-gpu?plan_id=0&group_id=1">
@@ -52,19 +69,6 @@ Users are expected to use this software responsibly and legally. If using a real
 </a>
 </p>
 
-<p align="center">
-  <strong>Windows • Mac Silicon • CPU • NVIDIA • AMD</strong>
-</p>
-
-<p align="center">
-  Builds optimized for your hardware.
-</p>
-
-<p align="center">
-  <a href="https://deeplivecam.net/index.php/quickstart">
-    <img src="media/Download.png" width="280" alt="Download">
-  </a>
-</p>
 
 > **Ultimate** includes **30+ exclusive features**, performance optimizations, and **priority support** We only have a single official website which is https://deeplivecam.net . Please be careful on where you download other versions of this application aside from that website and this github repo.
 
